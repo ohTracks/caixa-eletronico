@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 60px;
+    padding: 10px;
+
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+    background-color: rgb(28, 29, 28);
+    color: rgb(20, 240, 20);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    background-color: rgb(58, 58, 58);
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+main h2 {
+    color: rgb(20, 240, 20);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#depositDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;;
+    gap: 5px;
+
+    width: 50%;    
+}
+
+#depositDiv input {
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 200px;
+
+    appearance: none;
+    -moz-appearance: textfield;
+
+}
+
+#depositDiv button {
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 200px;
+
+    background-color: rgb(20, 240, 20);
+    color: rgb(58, 58, 58);
+}
+
+
+
+#withdrawDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;;
+    gap: 5px;
+    
+    width: 50%;  
+}
+
+#withdrawDiv input {
+    border: none;
+    border-radius: 5px;
+    appearance: none;
+    -moz-appearance: textfield;
+    height: 30px;
+    width: 200px;
+
+}
+
+#withdrawDiv button {
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 200px;
+
+    background-color: rgb(20, 240, 20);
+    color: rgb(58, 58, 58);
+}
+
+
+
+footer {
+    background-color: rgb(28, 29, 28);
+    color: rgb(20, 240, 20);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
