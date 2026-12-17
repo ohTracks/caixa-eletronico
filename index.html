@@ -12,16 +12,18 @@
     </header>
 
     <main>
-      <h2>Balance: $0,00</h2>
+      <h2 id="balanceValue">Balance: $0,00</h2>
+
+      <p></p>
 
       <div id="depositDiv">
         <input type="number" id="depositValue" placeholder="Deposit a Value" />
-        <button>Deposit</button>
+        <button onclick="atm.deposit()">Deposit</button>
       </div>
 
       <div id="withdrawDiv">
         <input type="number" id="withdrawValue" placeholder="Withdraw a Value"/>
-        <button>Withdraw</button>
+        <button onclick="atm.withdraw()">Withdraw</button>
       </div>
     </main>
 

@@ -21,6 +21,7 @@ body {
     flex-direction: column;
     min-height: 100dvh;
     background-color: rgb(58, 58, 58);
+    line-height: 1.5;
 }
 
 main {
@@ -32,7 +33,15 @@ main {
     gap: 20px;
 }
 
-main h2 {
+main h2{
+    color: rgb(20, 240, 20);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: black;
+    width: 200px;
+    text-align: center;
+}
+
+main p {
     color: rgb(20, 240, 20);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -52,7 +61,7 @@ main h2 {
     border-radius: 5px;
     height: 30px;
     width: 200px;
-
+    text-align: center;
     appearance: none;
     -moz-appearance: textfield;
 
@@ -83,6 +92,7 @@ main h2 {
 #withdrawDiv input {
     border: none;
     border-radius: 5px;
+    text-align: center;
     appearance: none;
     -moz-appearance: textfield;
     height: 30px;
